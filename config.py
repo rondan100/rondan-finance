@@ -11,6 +11,7 @@ class PopularB3Asset(str, Enum):
     """
     # Lista original (com tickers atualizados)
     PETR4 = "PETR4.SA - Petrobras (PN)"
+    HAPV3 = "HAPV3.SA - Hapvida (ON)"
     VALE3 = "VALE3.SA - Vale (ON)"
     ITUB4 = "ITUB4.SA - Itaú Unibanco (PN)"
     BBDC4 = "BBDC4.SA - Bradesco (PN)"
@@ -35,7 +36,7 @@ class PopularB3Asset(str, Enum):
     CMIN3 = "CMIN3.SA - CSN Mineração (ON)"
     ASAI3 = "ASAI3.SA - Assaí Atacadista (ON)"
 
-    # +20 tickers populares adicionados
+    # Outros tickers populares adicionados
     PETR3 = "PETR3.SA - Petrobras (ON)"
     ITSA4 = "ITSA4.SA - Itaúsa (PN)"
     BPAC11 = "BPAC11.SA - BTG Pactual (Unit)"
@@ -51,7 +52,6 @@ class PopularB3Asset(str, Enum):
     RAIL3 = "RAIL3.SA - Rumo Logística (ON)"
     KLBN11 = "KLBN11.SA - Klabin (Unit)"
     RDOR3 = "RDOR3.SA - Rede D'Or (ON)"
-    HAPV3 = "HAPV3.SA - Hapvida (ON)"
     TOTS3 = "TOTS3.SA - TOTVS (ON)"
     TIMS3 = "TIMS3.SA - TIM Brasil (ON)"
     MULT3 = "MULT3.SA - Multiplan (ON)"
